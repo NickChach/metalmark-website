@@ -6,6 +6,10 @@ export default function SiteFooter() {
 	return (
 		<footer className={`wrap ${styles.footer}`}>
 			<Link href="#top">Metalmark ↑</Link>
+			<span className={styles.credit}>
+				<span>Built by</span>{" "}
+				<ExternalLink href="https://www.nickchachlioutis.gr">Nova Constant</ExternalLink>
+			</span>
 			<Link href="/docs#ai-coding-agents">
 				AI coding agents
 			</Link>

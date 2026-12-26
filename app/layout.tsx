@@ -9,8 +9,8 @@ const bodyFont = M_PLUS_U({
 });
 
 export const metadata: Metadata = {
-	title: "Metalmark — TypeScript change impact analysis",
-	description: "Trace dependencies and test refactors in your TypeScript project before editing a file.",
+	title: "Metalmark — TypeScript change impact analysis for AI coding agents",
+	description: "Give AI coding agents and developers compiler-backed insights into TypeScript dependencies. Trace impact, simulate refactors and prioritise tests before changing code.",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {

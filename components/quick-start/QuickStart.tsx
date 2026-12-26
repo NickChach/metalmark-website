@@ -1,22 +1,36 @@
 import CopyCommand from "@/components/copy-command/CopyCommand";
+import ExternalLink from "@/components/external-link/ExternalLink";
 import styles from "./quick-start.module.css";
 
 export default function QuickStart() {
   return (
     <section id="start" className={styles.start}>
       <h2>Quick start</h2>
+      <p>Metalmark runs locally on Linux with Node.js 26.x, starting at 26.15.1.</p>
+
+      <h3>Install Metalmark</h3>
+      <CopyCommand command="npm install --save-dev metalmark@preview" />
+
+      <h3>Inspect your project</h3>
+      <p>Run Metalmark from the directory containing your <code>tsconfig.json</code> file.</p>
+      <CopyCommand command="npx metalmark -inspect" />
+
+      <h3>Give your agent Metalmark</h3>
       <p>
-        The public preview runs on Linux with Node.js 26.x, starting at 26.15.1.
+        Any coding agent with terminal access can use Metalmark directly.
+        Install the Metalmark skill to give your agent a workflow for
+        investigating dependencies, simulating refactors and validating changes.
       </p>
-      <h3>Explore the sample project</h3>
-      <CopyCommand command="npx metalmark@preview -visualiser -sample" />
+      <ExternalLink href="https://github.com/NickChach/nc-stack#metalmark-setup">
+        Set up your coding agent&nbsp;→
+      </ExternalLink>
+
+      <h3>Explore your project in the visualiser</h3>
       <p>
-        Open the local URL printed in your terminal. Press Ctrl+C to stop the
-        visualiser.
+        Run the visualiser from the directory containing your <code>tsconfig.json</code> file.
+        Open the local URL printed in your terminal to explore your project’s dependency graph.
       </p>
-      <h3>Map your own project</h3>
-      <p>Run this from the directory containing your tsconfig.json file.</p>
-      <CopyCommand command="npx metalmark@preview -visualiser" />
+      <CopyCommand command="npx metalmark -visualiser" />
     </section>
   );
 }

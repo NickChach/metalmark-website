@@ -17,13 +17,13 @@
   z-index: 1;
   width: 54%;
 }
-.preview {
+.eyebrow {
   display: inline-flex;
   align-items: center;
   gap: 0.55rem;
   font-size: 0.92rem;
 }
-.preview:before {
+.eyebrow:before {
   content: "";
   width: 0.52rem;
   height: 0.52rem;

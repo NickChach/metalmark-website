@@ -1,0 +1,24 @@
+.agents {
+  border-top: var(--line);
+  padding-block: 4rem;
+  display: grid;
+  grid-template-columns: 38% 58%;
+  justify-content: space-between;
+}
+.agents p + p {
+  margin-top: 1rem;
+}
+.agents a {
+  display: inline-block;
+  margin-top: 1.4rem;
+  color: var(--light-blue);
+}
+.agents a:hover {
+  text-decoration: underline;
+}
+@media (max-width: 58rem) {
+  .agents {
+    grid-template-columns: 1fr;
+    padding-block: 3rem;
+  }
+}

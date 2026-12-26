@@ -25,9 +25,9 @@ const features: Feature[] = [
         <path d="M12 8v4M5 16v-4h14v4" />
       </svg>
     ),
-    title: "Find affected callers",
+    title: "Know what a change could affect",
     description:
-      "Start with a function and follow its callers across files. See how a change to formatPrice could reach both the shopping cart and checkout.",
+      "Before modifying a function, an agent can trace its callers across the codebase. See how a change to formatPrice could affect both the shopping cart and checkout.",
     anchor: "find-affected-symbols-or-files",
     command:
       "npx metalmark -impact -symbol 'function:src/price.ts#formatPrice'",
@@ -41,9 +41,9 @@ const features: Feature[] = [
         <path d="m7 6-6 6 6 6m10-12 6 6-6 6M14 3l-4 18" />
       </svg>
     ),
-    title: "Try a new return type",
+    title: "Test a change before making it",
     description:
-      "What happens if getUser can return null? Metalmark runs the compiler against a virtual edit and reports new errors without touching your files.",
+      "What would happen if getUser could return null? Metalmark applies the proposed change in memory and asks the TypeScript compiler which errors it would introduce.",
     anchor: "try-a-source-transformation",
     command:
       "npx metalmark -experiment -symbol 'function:src/user.ts#getUser' -return-type 'User | null'",
@@ -57,9 +57,9 @@ const features: Feature[] = [
         <path d="M8 3h8m-6 0v7L4 19q-1 2 2 2h12q3 0 2-2l-6-9V3M7 15h10" />
       </svg>
     ),
-    title: "Find tests to run first",
+    title: "Know which tests to run first",
     description:
-      "Follow dependency paths from a changed function to the tests that use it. Start with those tests before running the full suite.",
+      "Trace dependencies from a changed function to the tests that exercise it. Give your agent a starting point for validating its changes before running the full suite.",
     anchor: "prioritise-tests",
     command: "npx metalmark -tests -symbol 'function:src/price.ts#formatPrice'",
     nodes: ["formatPrice", "cart.test.ts", "price.test.ts"],
@@ -75,9 +75,9 @@ const features: Feature[] = [
         <path d="M6 8v8m12 0v-6q0-5-5-5m3-3-3 3 3 3" />
       </svg>
     ),
-    title: "Review staged changes",
+    title: "Review the consequences of a change",
     description:
-      "Compare the last commit with your staging area. See which symbols changed and trace their impact across the project.",
+      "Compare Git snapshots to discover which declarations changed and what depends on them. Review the impact of an agent’s work before committing it.",
     anchor: "compare-git-snapshots",
     command: "npx metalmark -diff -base HEAD -head INDEX",
     nodes: ["HEAD", "INDEX", "Impact report"],

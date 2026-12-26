@@ -1,16 +1,13 @@
 import Link from "next/link";
 import CopyCommand from "@/components/copy-command/CopyCommand";
 import Image from "next/image";
-import ExternalLink from "@/components/external-link/ExternalLink";
 import styles from "./hero.module.css";
 
 export default function Hero() {
 	return (
 		<section className={styles.hero}>
 			<div className={styles.intro}>
-				<ExternalLink className={styles.preview} href="https://www.npmjs.com/package/metalmark">
-					Public preview
-				</ExternalLink>
+				<span className={styles.eyebrow}>Open-source developer tooling</span>
 				<h1>
 					See beyond <span>the diff</span>
 				</h1>
