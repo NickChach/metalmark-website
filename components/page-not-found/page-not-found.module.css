@@ -1,0 +1,63 @@
+.page {
+  min-height: 100svh;
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+}
+.content {
+  text-align: center;
+  padding-block: 3rem;
+}
+.art {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: clamp(5rem, 17vw, 13rem);
+  font-weight: 700;
+  line-height: 1;
+  margin-bottom: 1.5rem;
+}
+.art::before {
+  content: "";
+  position: absolute;
+  inset: -10% 0;
+  background: radial-gradient(#137a9c77 0.055rem, transparent 0.07rem)
+    center/1.35rem 1.35rem;
+  mask-image: radial-gradient(ellipse closest-side, #000 45%, transparent);
+  z-index: -1;
+}
+.art img {
+  width: 1.55em;
+  height: auto;
+}
+.content h1 {
+  font-size: clamp(2rem, 4vw, 3rem);
+  letter-spacing: -0.04em;
+  line-height: 1.2;
+}
+.content p {
+  margin: 1rem auto 2rem;
+}
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 1.25rem 2rem;
+  color: var(--light-blue);
+}
+.actions a:hover {
+  text-decoration: underline;
+}
+.home {
+  background: var(--light-blue);
+  color: var(--black);
+  font-weight: 700;
+  padding: 0.8rem 1.5rem;
+  border-radius: 0.32rem;
+}
+.actions .home:hover {
+  background: var(--white);
+  color: var(--black);
+  text-decoration: none;
+}
