@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 265 215">
+  <defs>
+    <polygon id="butterfly" points="0,6 62.5,14 125,70 187.5,14 250,6 225,106 170,126 195,178 142.5,192 125,148 107.5,192 55,178 80,126 25,106"/>
+  </defs>
+  <use href="#butterfly" x="15" y="15" fill="#d96b27"/>
+  <use href="#butterfly" fill="#1ca3ec"/>
+</svg>
