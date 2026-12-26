@@ -1,5 +1,7 @@
 import type { Metadata } from "next";
 import { M_PLUS_U } from "next/font/google";
+import { Analytics } from "@vercel/analytics/next";
+import { SpeedInsights } from "@vercel/speed-insights/next";
 import "./globals.css";
 
 const bodyFont = M_PLUS_U({
@@ -50,6 +52,8 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
 	return (
 		<html lang="en" className={bodyFont.className}>
 			<body id="top">{children}</body>
+			<Analytics />
+			<SpeedInsights />
 		</html>
 	);
 }
