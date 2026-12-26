@@ -1,3 +1,4 @@
+import ExternalLink from "@/components/external-link/ExternalLink";
 import CopyCommand from "@/components/copy-command/CopyCommand";
 import type { Chapter } from "./types";
 
@@ -53,7 +54,7 @@ export const resources = {
       title: "Build from source",
       content: (
         <>
-          <p>Start in the <a href="https://github.com/NickChach/metalmark">Metalmark repository</a>.</p>
+          <p>Start in the <ExternalLink href="https://github.com/NickChach/metalmark">Metalmark repository</ExternalLink>.</p>
           <p>The repository pins Node.js 26.15.1 in <code>.nvmrc</code> for development and testing. Run <code>nvm use</code> in the repository root to select that version,
           then install the dependencies and build once.</p>
           <CopyCommand command="npm ci" />
@@ -81,12 +82,12 @@ export const resources = {
           <p>Run <code>npm run audit</code> for the full Vitest suite, Phases I–III and the v0.6.1 test prioritisation and discovery checks. Run one group with{" "}
           <code>npm run audit -- phase-i</code>, <code>phase-ii</code>, <code>phase-iii</code> or <code>tests</code>. The release audit and Phase III require the visualiser dependencies and
           Chromium. Run <code>npm run --silent benchmark:accuracy</code> for the test recommendation benchmark in JSON. Run <code>npm run audit -- phase-iv</code>
-          separately to check <a href="https://github.com/NickChach/metalmark/blob/main/test/acceptance/README.md#phase-iv-acceptance">Phase IV features in development</a>. Unimplemented features fail their
-          cases. Run <code>npm run audit -- content-mappers</code> with the <a href="https://github.com/NickChach/metalmark/blob/main/test/acceptance/README.md#content-mapper-acceptance">prepared Vue fixture</a> to check
+          separately to check <ExternalLink href="https://github.com/NickChach/metalmark/blob/main/test/acceptance/README.md#phase-iv-acceptance">Phase IV features in development</ExternalLink>. Unimplemented features fail their
+          cases. Run <code>npm run audit -- content-mappers</code> with the <ExternalLink href="https://github.com/NickChach/metalmark/blob/main/test/acceptance/README.md#content-mapper-acceptance">prepared Vue fixture</ExternalLink> to check
           mapper execution, ingestion, source mapping, dependencies, Vue semantics and diagnostics. See the{" "}
-          <a href="https://github.com/NickChach/metalmark/blob/main/test/acceptance/README.md">acceptance guide</a> for setup, focused runs, and sign-off.</p>
+          <ExternalLink href="https://github.com/NickChach/metalmark/blob/main/test/acceptance/README.md">acceptance guide</ExternalLink> for setup, focused runs, and sign-off.</p>
           <p>Run <code>npm run check --prefix visualiser</code> to lint and typecheck the visualiser. Use <code>npm run dev --prefix visualiser</code> for Next.js hot reload
-          with the sample report. See the <a href="https://github.com/NickChach/metalmark/blob/main/visualiser/README.md">visualiser guide</a> for the production
+          with the sample report. See the <ExternalLink href="https://github.com/NickChach/metalmark/blob/main/visualiser/README.md">visualiser guide</ExternalLink> for the production
           workflow. <code>npm pack</code> runs a clean build before packaging the CLI and dashboard.</p>
         </>
       ),
@@ -96,7 +97,7 @@ export const resources = {
       title: "Licences",
       content: (
         <>
-          <p>Metalmark uses the <a href="https://github.com/NickChach/metalmark/blob/main/LICENSE">MIT licence</a>. The <a href="https://github.com/NickChach/metalmark/blob/main/THIRD_PARTY_NOTICES.txt">third-party notices</a> cover the libraries and fonts bundled with the
+          <p>Metalmark uses the <ExternalLink href="https://github.com/NickChach/metalmark/blob/main/LICENSE">MIT licence</ExternalLink>. The <ExternalLink href="https://github.com/NickChach/metalmark/blob/main/THIRD_PARTY_NOTICES.txt">third-party notices</ExternalLink> cover the libraries and fonts bundled with the
           visualiser.</p>
         </>
       ),

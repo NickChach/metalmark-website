@@ -1,3 +1,4 @@
+import Link from "next/link";
 import CopyCommand from "@/components/copy-command/CopyCommand";
 import type { Chapter } from "./types";
 
@@ -46,7 +47,7 @@ export const changeAnalysis = {
           <CopyCommand command="metalmark -tests -project test/tsconfig.json -base HEAD -head INDEX" />
           <p>Repeat <code>-symbol</code> to investigate multiple targets without Git. Copy IDs from <code>-symbols</code> using the same project config. Without <code>-symbol</code>,
           Metalmark compares HEAD with the working tree by default. It accepts the same <code>-base</code>, <code>-head</code> and <code>-patch</code> options as{" "}
-          <a href="#compare-git-snapshots">Git comparisons</a>. Choose either symbols or a Git comparison.</p>
+          <Link href="#compare-git-snapshots">Git comparisons</Link>. Choose either symbols or a Git comparison.</p>
           <p>The JSON report lists the selected or changed declarations in <code>targetIds</code>. Each entry in <code>tests</code> has a config-relative <code>file</code>, minimum{" "}
           <code>distance</code> and one reason per reachable target in <code>reasons</code>. Direct tests come first, followed by tests through helpers or other
           dependencies. Equal distances are ordered by file path. Each reason includes a shortest <code>path</code> beginning with a recognised <code>TESTS</code> edge,

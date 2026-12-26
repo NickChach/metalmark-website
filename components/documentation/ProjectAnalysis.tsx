@@ -1,3 +1,4 @@
+import Link from "next/link";
 import CopyCommand from "@/components/copy-command/CopyCommand";
 import type { Chapter } from "./types";
 
@@ -134,7 +135,7 @@ export const projectAnalysis = {
           <code>kind</code>, and <code>to</code>, and evidence by file, line, and column.</p>
           <p>Static literal keys retain their identity through parentheses and type-only syntax such as <code>[&quot;count&quot; as const]</code>. This applies to computed
           declarations and accesses. An expression such as <code>[key as &quot;count&quot;]</code> still uses a runtime key and remains outside this analysis.</p>
-          <p>See <a href="#mdx-dependencies">MDX dependencies</a> for document discovery and <a href="#vue">Vue</a> for template analysis.</p>
+          <p>See <Link href="#mdx-dependencies">MDX dependencies</Link> for document discovery and <Link href="#vue">Vue</Link> for template analysis.</p>
         </>
       ),
     },

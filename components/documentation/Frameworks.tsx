@@ -1,3 +1,4 @@
+import Link from "next/link";
 import CopyCommand from "@/components/copy-command/CopyCommand";
 import type { Chapter } from "./types";
 
@@ -10,8 +11,8 @@ export const frameworks = {
       content: (
         <>
           <p>Metalmark analyses the files TypeScript loads for your selected <code>tsconfig.json</code>. Enable <code>allowJs</code> to include JavaScript files.{" "}
-          <a href="#inspect">Inspect the project</a> to check which files the compiler loaded. Some{" "}
-          <a href="#try-a-source-transformation">source transformations</a> can update JavaScript consumers of a TypeScript declaration in memory.</p>
+          <Link href="#inspect">Inspect the project</Link> to check which files the compiler loaded. Some{" "}
+          <Link href="#try-a-source-transformation">source transformations</Link> can update JavaScript consumers of a TypeScript declaration in memory.</p>
         </>
       ),
     },
@@ -22,7 +23,7 @@ export const frameworks = {
         <>
           <p>In TSX and JSX, Metalmark links component tags to local declarations through <code>RENDERS</code> edges. For example, a component that renders{" "}
           <code>&lt;Cart /&gt;</code> depends on the local <code>Cart</code> declaration. Intrinsic elements such as <code>&lt;div&gt;</code> are skipped. The{" "}
-          <a href="#graph">dependency graph</a> describes which imports and component declarations Metalmark can resolve.</p>
+          <Link href="#graph">dependency graph</Link> describes which imports and component declarations Metalmark can resolve.</p>
         </>
       ),
     },
@@ -36,7 +37,7 @@ export const frameworks = {
           and its installed mappers</strong>. The flag permits TypeScript to launch external programs with your user permissions. Metalmark&apos;s in-memory edits
           and Git snapshots do not sandbox a mapper or restrict its own access to the filesystem. The dashboard takes this permission at startup.
           Browser requests cannot enable it.</p>
-          <p>See <a href="#vue">Vue</a> for a mapper configuration example and the commands to inspect mapped components.</p>
+          <p>See <Link href="#vue">Vue</Link> for a mapper configuration example and the commands to inspect mapped components.</p>
           <p>For registered mappers, <code>-inspect</code> includes a <code>contentMappers</code> array with the package, version when available, status (<code>active</code>, <code>disabled</code>
           or <code>failed</code>), <code>mappedSourceCount</code>, <code>mappedFiles</code> and <code>incompleteFiles</code>. The lists use original paths relative to the selected config. A type
           error in a successfully transformed file still counts as a mapped source. A missing or invalid mapper can stop the command with a
@@ -60,7 +61,7 @@ export const frameworks = {
       title: "Vue",
       content: (
         <>
-          <p>Vue analysis requires a <a href="#use-a-typescript-content-mapper">TypeScript content mapper</a>. <strong>Only use <code>-run-external-code</code> if you trust the
+          <p>Vue analysis requires a <Link href="#use-a-typescript-content-mapper">TypeScript content mapper</Link>. <strong>Only use <code>-run-external-code</code> if you trust the
           project and its installed mappers.</strong> TypeScript can run external programs with your user permissions.</p>
           <p>Add <code>@vue/content-mapper</code> to the <code>devDependencies</code> of the Vue project you&apos;re analysing. Metalmark never installs a mapper.
           Run this command from the root of that Vue project.</p>
@@ -114,7 +115,7 @@ export const frameworks = {
         <>
           <p>Metalmark traces inter-process communication (IPC) through literal channel names. For example, it connects an <code>ipcRenderer.invoke</code> call to a
           matching <code>ipcMain.handle</code> registration. It also tracks reads of bindings exposed through <code>contextBridge.exposeInMainWorld</code>. See{" "}
-          <a href="#graph">Build the dependency graph</a> for supported endpoints and bridge access.</p>
+          <Link href="#graph">Build the dependency graph</Link> for supported endpoints and bridge access.</p>
         </>
       ),
     },

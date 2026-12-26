@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
 import type { Topic } from "../documentation/types";
 import styles from "./docs-navigation.module.css";
@@ -62,10 +63,10 @@ export default function DocsNavigation({ chapters }: DocsNavigationProps) {
         <div key={title}>
           <strong>{title}</strong>
           {topics.map(topic => (
-            <a key={topic.id} href={`#${topic.id}`}
+            <Link key={topic.id} href={`#${topic.id}`}
               aria-current={active === topic.id ? "location" : undefined}>
               {topic.title}
-            </a>
+            </Link>
           ))}
         </div>
       ))}

@@ -1,3 +1,4 @@
+import Link from "next/link";
 import DocsNavigation from "@/components/docs-navigation/DocsNavigation";
 import { gettingStarted } from "./GettingStarted";
 import { projectAnalysis } from "./ProjectAnalysis";
@@ -21,7 +22,7 @@ export default function Documentation() {
         {chapters.flatMap(({ topics }) =>
           topics.map(({ id, title, content }) => (
             <section id={id} key={id}>
-              <h2><a href={`#${id}`}>{title}</a></h2>
+              <h2><Link href={`#${id}`}>{title}</Link></h2>
               {content}
             </section>
           ))

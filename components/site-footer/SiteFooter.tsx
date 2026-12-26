@@ -5,7 +5,7 @@ import styles from "./site-footer.module.css";
 export default function SiteFooter() {
 	return (
 		<footer className={`wrap ${styles.footer}`}>
-			<a href="#top">Metalmark ↑</a>
+			<Link href="#top">Metalmark ↑</Link>
 			<Link href="/docs#ai-coding-agents">
 				AI coding agents
 			</Link>
