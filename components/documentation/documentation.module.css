@@ -1,0 +1,124 @@
+.docs {
+  display: grid;
+  grid-template-columns: 14rem minmax(0, 46rem);
+  align-items: start;
+  gap: clamp(2rem, 7vw, 7rem);
+  padding-block: 3rem 6rem;
+}
+.docs h1 {
+  font-size: clamp(2.35rem, 5vw, 3.5rem);
+  line-height: 1.15;
+  letter-spacing: -0.05em;
+  margin-bottom: 2.5rem;
+}
+.docs section {
+  scroll-margin-top: 2rem;
+}
+.docs section + section {
+  margin-top: 2.4rem;
+  padding-top: 2.4rem;
+  border-top: var(--line);
+}
+.docs h2 {
+  font-size: clamp(1.55rem, 3vw, 1.9rem);
+  letter-spacing: -0.025em;
+}
+@media (max-width: 48rem) {
+  .docs {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1.5rem;
+    padding-block: 0 3rem;
+  }
+  .docs section {
+    scroll-margin-top: 5rem;
+  }
+}
+.docs article {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.docs :is(p, li, td) {
+  color: #e8e4dfd9;
+  line-height: 1.75;
+  font-size: 1.025rem;
+}
+.docs :is(p, button, pre, details, [role="region"]) {
+  margin-block: 1rem;
+}
+.docs :is(ul, ol) {
+  padding-left: 1.45rem;
+}
+.docs li + li {
+  margin-top: 0.6rem;
+}
+.docs li::marker,
+.docs summary::marker {
+  color: var(--light-blue);
+}
+.docs h3 {
+  margin: 2rem 0 0.75rem;
+  font-size: 1.35rem;
+}
+.docs button {
+  width: 100%;
+  justify-content: space-between;
+  padding: 1rem 1.2rem;
+  background: #0003;
+}
+.docs :is(p, li, td) code {
+  background: #ffffff0f;
+  padding: 0.12em 0.3em;
+  border-radius: 0.25em;
+}
+.docs :is(p, li, td, pre) code::before {
+  content: none;
+}
+.docs :is(p, li, td) a {
+  color: var(--light-blue);
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+.docs :is(p, li, td) a:hover {
+  color: var(--white);
+}
+.docs pre {
+  padding: 1rem;
+  background: #0003;
+  white-space: pre-wrap;
+  tab-size: 2;
+}
+.docs details {
+  border-bottom: var(--line);
+  padding-bottom: 1rem;
+}
+.docs summary {
+  cursor: pointer;
+  font-weight: bold;
+}
+.docs [role="region"] {
+  overflow-x: auto;
+}
+.docs table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+.docs :is(th, td) {
+  padding: 0.75rem;
+  border-bottom: var(--line);
+  vertical-align: top;
+}
+.docs th {
+  background: #137a9c24;
+}
+.docs td {
+  font-size: 0.96rem;
+}
+.docs td:first-child {
+  width: 38%;
+}
+@media (max-width: 36rem) {
+  .docs table {
+    min-width: 32rem;
+  }
+}

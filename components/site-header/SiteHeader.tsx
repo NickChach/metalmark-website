@@ -1,20 +1,21 @@
+import Link from "next/link";
 import { Goldman } from "next/font/google";
 import ExternalLink from "@/components/external-link/ExternalLink";
 import styles from "./site-header.module.css";
 
 const goldman = Goldman({ weight: "400", subsets: ["latin"] });
 
-export default function SiteHeader() {
+export default function SiteHeader({ docs = false }: { docs?: boolean }) {
 	return (
 		<header className={styles.header}>
 			<div className={`wrap ${styles.bar}`}>
-				<a className={`${styles.brand} ${goldman.className}`} href="#top">
+				<Link className={`${styles.brand} ${goldman.className}`} href="/">
 					<span className={styles.mark} aria-hidden="true"></span>Metalmark
-				</a>
+				</Link>
 				<nav aria-label="Main">
-					<a href="#features">Features</a>
-					<a href="#start">Quick start</a>
-					<ExternalLink href="https://github.com/NickChach/metalmark#cli-reference">Docs</ExternalLink>
+					<Link href="/#features">Features</Link>
+					<Link href="/#start">Quick start</Link>
+					<Link href="/docs" aria-current={docs ? "page" : undefined}>Docs</Link>
 				</nav>
 				<ExternalLink className={styles.github} href="https://github.com/NickChach/metalmark" aria-label="GitHub">
 					<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">

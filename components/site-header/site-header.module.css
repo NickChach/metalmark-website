@@ -107,3 +107,7 @@
     border: 0;
   }
 }
+
+.bar [aria-current="page"] {
+  color: var(--light-blue);
+}

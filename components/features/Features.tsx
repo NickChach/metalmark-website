@@ -1,6 +1,6 @@
 "use client";
 import { useState, type ReactNode } from "react";
-import ExternalLink from "@/components/external-link/ExternalLink";
+import Link from "next/link";
 import styles from "./features.module.css";
 
 interface Feature {
@@ -122,12 +122,12 @@ export default function Features() {
         <div>
           <h2>{active.title}</h2>
           <p>{active.description}</p>
-          <ExternalLink
+          <Link
             className={styles.docs}
-            href={`https://github.com/NickChach/metalmark#${active.anchor}`}
+            href={`/docs#${active.anchor}`}
           >
-            Read the docs ↗
-          </ExternalLink>
+            Read the docs
+          </Link>
         </div>
         <div className={styles.diagram}>
           <code className={styles.command}>{active.command}</code>

@@ -1,0 +1,55 @@
+.navigation {
+  position: sticky;
+  top: 2rem;
+  max-height: calc(100dvh - 4rem);
+  overflow-y: auto;
+  scrollbar-width: none;
+  padding: 0.4rem;
+  background: var(--black);
+}
+.navigation select {
+  display: none;
+}
+.navigation div + div {
+  margin-top: 1.65rem;
+}
+.navigation strong {
+  display: block;
+  margin-bottom: 0.5rem;
+}
+.navigation a {
+  display: block;
+  padding: 0.32rem 1rem;
+  border-left: var(--line);
+  font-size: 0.95rem;
+  color: #e8e4dfbd;
+}
+.navigation a:hover,
+.navigation [aria-current] {
+  color: var(--light-blue);
+  border-color: currentColor;
+}
+.navigation [aria-current] {
+  background: #137a9c24;
+  box-shadow: inset 0.1rem 0 currentColor;
+}
+@media (max-width: 48rem) {
+  .navigation {
+    top: 0;
+    padding: 0.75rem 0;
+    z-index: 1;
+  }
+  .navigation div {
+    display: none;
+  }
+  .navigation select {
+    display: block;
+    font: inherit;
+    width: 100%;
+    padding: 0.5rem;
+    color: var(--white);
+    background: var(--black);
+    border: var(--line);
+    border-radius: 0.3rem;
+  }
+}
