@@ -1,0 +1,109 @@
+.bar,
+.bar nav,
+.brand,
+.github {
+  display: flex;
+  align-items: center;
+}
+.header {
+  border-bottom: var(--line);
+}
+.bar {
+  min-height: 5.25rem;
+  gap: 3rem;
+}
+.brand {
+  font-size: 1.85rem;
+  line-height: normal;
+  letter-spacing: 0.1em;
+  text-shadow: 0.1rem 0.1rem 0.25rem var(--orange);
+  gap: 0.8rem;
+  margin-right: auto;
+}
+.mark {
+  position: relative;
+  isolation: isolate;
+  inline-size: 2.5rem;
+  block-size: 2rem;
+  z-index: 1;
+}
+
+.mark::before,
+.mark::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  inline-size: 2.5rem;
+  block-size: 2rem;
+  clip-path: polygon(
+    0 3%,
+    25% 7%,
+    50% 35%,
+    75% 7%,
+    100% 3%,
+    90% 53%,
+    68% 63%,
+    78% 89%,
+    57% 96%,
+    50% 74%,
+    43% 96%,
+    22% 89%,
+    32% 63%,
+    10% 53%
+  );
+}
+
+.mark::before {
+  z-index: 0;
+  background: var(--orange);
+  translate: 0.15rem 0.15rem;
+  filter: blur(1rem);
+}
+
+.mark::after {
+  z-index: 1;
+  background: var(--light-blue);
+}
+
+.bar nav {
+  gap: 2.5rem;
+}
+.github {
+  gap: 0.55rem;
+  border-left: var(--line);
+  padding-left: 2.3rem;
+}
+.github svg {
+  width: 1.35rem;
+}
+@media (max-width: 58rem) {
+  .bar {
+    gap: 1rem;
+  }
+  .bar nav {
+    gap: 1rem;
+  }
+  .github {
+    padding-left: 1rem;
+  }
+}
+@media (max-width: 45rem) {
+  .bar {
+    flex-wrap: wrap;
+    padding: 1rem 0;
+  }
+  .brand {
+    font-size: 1.45rem;
+  }
+  .bar nav {
+    order: 3;
+    width: 100%;
+    justify-content: space-between;
+  }
+  .github span {
+    display: none;
+  }
+  .github {
+    border: 0;
+  }
+}

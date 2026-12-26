@@ -1,18 +1,33 @@
 import { defineConfig, globalIgnores } from "eslint/config";
-import nextVitals from "eslint-config-next/core-web-vitals";
-import nextTs from "eslint-config-next/typescript";
+import next from "@next/eslint-plugin-next";
+import babel from "next/dist/compiled/babel/eslint-parser.js";
 
 const eslintConfig = defineConfig([
-  ...nextVitals,
-  ...nextTs,
-  // Override default ignores of eslint-config-next.
-  globalIgnores([
-    // Default ignores of eslint-config-next:
-    ".next/**",
-    "out/**",
-    "build/**",
-    "next-env.d.ts",
-  ]),
+  globalIgnores([".next/**", "out/**", "build/**", "next-env.d.ts"]),
+  {
+    files: ["**/*.{js,mjs,cjs,jsx,ts,tsx,mts,cts}"],
+    extends: [next.configs["core-web-vitals"]],
+    languageOptions: {
+      parserOptions: { ecmaFeatures: { jsx: true } },
+    },
+  },
+  {
+    files: ["**/*.{ts,tsx,mts,cts}"],
+    languageOptions: {
+      // Use Next's bundled TypeScript parser and let ESLint 10 manage scopes.
+      parser: { meta: babel.meta, parse: babel.parse },
+      parserOptions: {
+        requireConfigFile: false,
+        babelOptions: { configFile: false, babelrc: false, parserOpts: { plugins: ["typescript"] } },
+      },
+    },
+  },
+  {
+    files: ["**/*.tsx"],
+    languageOptions: {
+      parserOptions: { babelOptions: { parserOpts: { plugins: ["typescript", "jsx"] } } },
+    },
+  },
 ]);
 
 export default eslintConfig;

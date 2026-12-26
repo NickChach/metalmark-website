@@ -1,0 +1,10 @@
+.start {
+  border-top: var(--line);
+  padding: 3rem 0;
+}
+.start h3 {
+  margin: 2rem 0 0.5rem;
+}
+.start button {
+  margin: 1rem 0;
+}

@@ -1,0 +1,116 @@
+.actions {
+  display: flex;
+  align-items: center;
+}
+.hero h1 span {
+  display: block;
+}
+.hero {
+  position: relative;
+  display: grid;
+  align-items: center;
+  min-height: clamp(34rem, 45vw, 40rem);
+  padding: 4rem 0;
+}
+.intro {
+  position: relative;
+  z-index: 1;
+  width: 54%;
+}
+.preview {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  font-size: 0.92rem;
+}
+.preview:before {
+  content: "";
+  width: 0.52rem;
+  height: 0.52rem;
+  border-radius: 50%;
+  background: var(--orange);
+  box-shadow: 0 0 0.6rem #d96b2788;
+}
+.hero h1 {
+  font-size: clamp(3rem, 5vw, 4.35rem);
+  line-height: 1.09;
+  letter-spacing: -0.05em;
+  margin: 1.1rem 0 1.5rem;
+}
+.intro p {
+  font-size: clamp(1.05rem, 1.42vw, 1.23rem);
+  max-width: 29em;
+}
+.actions {
+  gap: 1rem;
+  margin-top: 2.2rem;
+  flex-wrap: wrap;
+}
+.primary {
+  border-radius: 0.32rem;
+  min-height: 3.2rem;
+  padding: 0.7rem 1rem;
+  display: grid;
+  place-items: center;
+  background: var(--light-blue);
+  color: var(--black);
+  font-weight: 700;
+  padding-inline: 1.5rem;
+}
+.primary:hover {
+  background: var(--white);
+  color: var(--black);
+}
+.art {
+  width: 55%;
+  position: absolute;
+  right: -4%;
+  background: radial-gradient(#137a9c77 0.055rem, transparent 0.07rem)
+    center/1.35rem 1.35rem;
+  mask-image: radial-gradient(ellipse, #000 73%, transparent 87%);
+}
+.art img {
+  height: auto;
+  display: block;
+  width: 100%;
+}
+@media (max-width: 70rem) {
+  .actions {
+    gap: 0.6rem;
+  }
+  .actions > * {
+    padding-inline: 0.75rem;
+  }
+  .actions code {
+    font-size: 0.8rem;
+  }
+}
+@media (max-width: 58rem) {
+  .hero {
+    grid-template-columns: 1fr;
+    padding: 3rem 0 1rem;
+    text-align: center;
+  }
+  .intro {
+    width: 100%;
+  }
+  .intro p,
+  .art {
+    margin: auto;
+  }
+  .actions {
+    justify-content: center;
+  }
+  .art {
+    position: static;
+    width: min(100%, 32rem);
+  }
+  .hero h1 {
+    font-size: clamp(2rem, 8.7vw, 3.8rem);
+  }
+}
+@media (max-width: 45rem) {
+  .primary {
+    width: 100%;
+  }
+}

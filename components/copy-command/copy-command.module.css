@@ -1,0 +1,37 @@
+.copy {
+  display: flex;
+  align-items: center;
+  border-radius: 0.32rem;
+  min-height: 3.2rem;
+  padding: 0.7rem 1rem;
+  gap: 1rem;
+  border: 0.0625rem solid #e8e4df47;
+  background: #0002;
+  max-width: 100%;
+  text-align: left;
+}
+.copy:hover {
+  border-color: var(--light-blue);
+}
+.copy svg {
+  width: 1.25rem;
+  flex: none;
+  stroke: currentColor;
+  fill: none;
+  stroke-linejoin: round;
+  stroke-linecap: round;
+  stroke-width: 1.7;
+}
+.status {
+  position: fixed;
+}
+.status:not(:empty) {
+  bottom: 2rem;
+  left: 50%;
+  transform: translateX(-50%);
+  background: var(--white);
+  color: var(--black);
+  padding: 0.6rem 1rem;
+  border-radius: 0.3rem;
+  z-index: 2;
+}
