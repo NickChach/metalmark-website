@@ -16,7 +16,7 @@ export default function Hero() {
 				</h1>
 				<p>
 					Built for the age of AI-assisted development, Metalmark gives your coding agents compiler-backed dependency analysis,
-					change impact predictions and virtual refactoring for you TypeScript codebase.
+					change impact predictions and virtual refactoring for your TypeScript codebase.
 				</p>
 				<div className={styles.actions}>
 					<Link className={styles.primary} href="#start">
