@@ -10,7 +10,40 @@ const bodyFont = M_PLUS_U({
 
 export const metadata: Metadata = {
 	title: "Metalmark — TypeScript change impact analysis for AI coding agents",
-	description: "Give AI coding agents and developers compiler-backed insights into TypeScript dependencies. Trace impact, simulate refactors and prioritise tests before changing code.",
+	description:
+		"Give AI coding agents and developers compiler-backed insights into TypeScript dependencies. Trace impact, simulate refactors and prioritise tests before changing code.",
+	authors: [{ name: "NovaConstant — NickChachlioutis" }],
+	keywords: [
+		"Metalmark",
+		"dev tool",
+		"developer tool",
+		"TypeScript",
+		"AI coding agents",
+		"static analysis",
+		"dependency analysis",
+		"dependency graph",
+		"change impact analysis",
+		"code impact analysis",
+		"virtual refactoring",
+		"counterfactual refactoring",
+		"TypeScript refactoring",
+		"test prioritisation",
+		"codebase analysis",
+		"CLI tool",
+		"open-source",
+	],
+	robots: {
+		index: true,
+		follow: true,
+		nocache: false,
+		googleBot: {
+			index: true,
+			follow: true,
+			"max-snippet": -1,
+			"max-image-preview": "large",
+			"max-video-preview": -1,
+		},
+	},
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
