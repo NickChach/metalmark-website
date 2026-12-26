@@ -19,7 +19,10 @@ export default function Hero() {
 					<Link className={styles.primary} href="#start">
 						Get started
 					</Link>
-					<CopyCommand command="npm i -D metalmark@preview" />
+					<div className={styles.install}>
+						<CopyCommand command="npm i -D metalmark@preview" />
+						<small>Linux only · Node.js 26.15.1+ (26.x)</small>
+					</div>
 				</div>
 			</div>
 			<div className={styles.art} aria-hidden="true">
